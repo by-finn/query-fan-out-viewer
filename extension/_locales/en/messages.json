@@ -1,0 +1,203 @@
+{
+  "language": {
+    "message": "en"
+  },
+  "name": {
+    "message": "Query Fan-Out Viewer by Finn Garden"
+  },
+  "description": {
+    "message": "See the web searches ChatGPT ran before it answered you, and the pages it found. It all stays in your browser."
+  },
+  "tooltip": {
+    "message": "See the searches behind ChatGPT's answers"
+  },
+  "title": {
+    "message": "Query Fan-Out"
+  },
+  "private": {
+    "message": "Private: nothing is sent"
+  },
+  "reading": {
+    "message": "Looking at this page…"
+  },
+  "reloading": {
+    "message": "Reloading the conversation…"
+  },
+  "elsewhereTitle": {
+    "message": "Open ChatGPT"
+  },
+  "elsewhereText": {
+    "message": "This works on chatgpt.com. Open it, then click the icon again in that tab."
+  },
+  "openChat": {
+    "message": "Open ChatGPT"
+  },
+  "reloadTitle": {
+    "message": "See the searches of these answers"
+  },
+  "reloadText": {
+    "message": "Once ChatGPT has finished, reload the page: it sends its searches again, and they show up here. A message you are still typing would be lost."
+  },
+  "reload": {
+    "message": "Reload and read"
+  },
+  "noneTitle": {
+    "message": "ChatGPT ran no search here"
+  },
+  "noneText": {
+    "message": "It answered from what it already knows, so there is nothing to list. Ask again with web search on: click + in its box and choose Web search."
+  },
+  "hiddenTitle": {
+    "message": "ChatGPT kept its searches to itself"
+  },
+  "hiddenText": {
+    "message": "ChatGPT used the web, but the words of its searches weren't in the data it sent. That can happen when you are signed out: sign in, then ask again."
+  },
+  "failTitle": {
+    "message": "The conversation didn't come through"
+  },
+  "failText": {
+    "message": "Wait until ChatGPT has finished loading, then try again. If it keeps failing, ChatGPT has changed something and the extension needs an update."
+  },
+  "retry": {
+    "message": "Try again"
+  },
+  "oneSearch": {
+    "message": "1 search for this question"
+  },
+  "manySearches": {
+    "message": "$1 searches for this question"
+  },
+  "question": {
+    "message": "Question"
+  },
+  "unnamed": {
+    "message": "Start of the conversation not loaded"
+  },
+  "tabSearches": {
+    "message": "Searches"
+  },
+  "tabPages": {
+    "message": "Pages found"
+  },
+  "copy": {
+    "message": "Copy this search"
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "google": {
+    "message": "Search it on Google"
+  },
+  "inside": {
+    "message": "only in $1"
+  },
+  "cited": {
+    "message": "in the answer"
+  },
+  "opened": {
+    "message": "opened"
+  },
+  "pageCounts": {
+    "message": "Opened by ChatGPT: $1 · In the answer: $2"
+  },
+  "site": {
+    "message": "Is your site there?"
+  },
+  "sitePlaceholder": {
+    "message": "example.com"
+  },
+  "siteCited": {
+    "message": "Yes: the answer links to $1."
+  },
+  "siteOpened": {
+    "message": "Opened, but not linked: ChatGPT opened a page of $1, but its answer has no link to it."
+  },
+  "siteSkipped": {
+    "message": "Found, but not opened: $1 came up in ChatGPT's searches, but ChatGPT opened other pages."
+  },
+  "siteFound": {
+    "message": "Found, but not linked: ChatGPT came across $1, but its answer has no link to it."
+  },
+  "siteAbsent": {
+    "message": "No: ChatGPT didn't come across $1."
+  },
+  "siteWrong": {
+    "message": "Type a site's address, such as example.com."
+  },
+  "copyAll": {
+    "message": "Copy the searches"
+  },
+  "partial": {
+    "message": "Long conversation: only its last questions are listed."
+  },
+  "noPages": {
+    "message": "ChatGPT didn't send any page for this question."
+  },
+  "footer": {
+    "message": "Free, by Finn Garden"
+  },
+  "independent": {
+    "message": "Not affiliated with OpenAI"
+  },
+  "wordless": {
+    "message": "Question without text"
+  },
+  "siteUnknown": {
+    "message": "Can't tell: ChatGPT didn't send the pages it found."
+  },
+  "noneEndTitle": {
+    "message": "No search in the part that loaded"
+  },
+  "noneEndText": {
+    "message": "ChatGPT sends only the end of a long conversation, and it ran no search there. Ask your question again in a new conversation, with web search on."
+  },
+  "zeroSearches": {
+    "message": "No search to show"
+  },
+  "copyPages": {
+    "message": "Copy the pages"
+  },
+  "unfinishedTitle": {
+    "message": "The answer isn't finished"
+  },
+  "unfinishedText": {
+    "message": "The end of ChatGPT's answer hasn't come through. Wait until it has finished, then read again. If it has stopped, ask again."
+  },
+  "lastUnfinished": {
+    "message": "The end of the last answer hasn't come through."
+  },
+  "lastHidden": {
+    "message": "For your last question, ChatGPT didn't send its searches."
+  },
+  "readyTitle": {
+    "message": "Ask your question"
+  },
+  "readyText": {
+    "message": "Its searches show up here while ChatGPT answers. Web search must be on: click + in ChatGPT's box and choose Web search."
+  },
+  "reloadOr": {
+    "message": "Or ask your next question: its searches show up here while ChatGPT answers, without a reload."
+  },
+  "live": {
+    "message": "ChatGPT is still answering: more searches may come."
+  },
+  "liveNone": {
+    "message": "ChatGPT is answering. Its searches show up here as it runs them."
+  },
+  "someUnread": {
+    "message": "Some answers on this page haven't been read."
+  },
+  "siteLive": {
+    "message": "Not so far."
+  },
+  "siteFoundLive": {
+    "message": "ChatGPT found $1. The end of the answer will tell if it links to it."
+  },
+  "temporary": {
+    "message": "Temporary chat: if you reload the page, you lose this conversation."
+  },
+  "temporaryWhy": {
+    "message": "Only the answers written while this panel is open can be read."
+  }
+}

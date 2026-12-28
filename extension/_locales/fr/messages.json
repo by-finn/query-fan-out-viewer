@@ -1,0 +1,203 @@
+{
+  "language": {
+    "message": "fr"
+  },
+  "name": {
+    "message": "Query Fan-Out Viewer by Finn Garden"
+  },
+  "description": {
+    "message": "Vois les recherches web que ChatGPT a lancées avant de te répondre, et les pages trouvées. Tout reste dans ton navigateur."
+  },
+  "tooltip": {
+    "message": "Voir les recherches derrière les réponses de ChatGPT"
+  },
+  "title": {
+    "message": "Query Fan-Out"
+  },
+  "private": {
+    "message": "Privé : rien n'est envoyé"
+  },
+  "reading": {
+    "message": "Lecture de cette page…"
+  },
+  "reloading": {
+    "message": "La conversation se recharge…"
+  },
+  "elsewhereTitle": {
+    "message": "Ouvre ChatGPT"
+  },
+  "elsewhereText": {
+    "message": "L'extension marche sur chatgpt.com. Ouvre-le, puis clique de nouveau sur l'icône dans cet onglet."
+  },
+  "openChat": {
+    "message": "Ouvrir ChatGPT"
+  },
+  "reloadTitle": {
+    "message": "Vois les recherches de ces réponses"
+  },
+  "reloadText": {
+    "message": "Quand ChatGPT a fini, recharge la page : il renvoie ses recherches, et elles s'affichent ici. Un message que tu es en train d'écrire serait perdu."
+  },
+  "reload": {
+    "message": "Recharger et lire"
+  },
+  "noneTitle": {
+    "message": "ChatGPT n'a rien cherché ici"
+  },
+  "noneText": {
+    "message": "Il a répondu avec ce qu'il sait déjà, il n'y a donc rien à lister. Repose la question avec la recherche web : clique sur + dans sa zone de texte et choisis Recherche web."
+  },
+  "hiddenTitle": {
+    "message": "ChatGPT n'a pas montré ses recherches"
+  },
+  "hiddenText": {
+    "message": "ChatGPT est allé sur le web, mais les mots de ses recherches n'étaient pas dans les données envoyées. Cela peut arriver sans compte connecté : connecte-toi, puis repose la question."
+  },
+  "failTitle": {
+    "message": "La conversation n'a pas pu être lue"
+  },
+  "failText": {
+    "message": "Attends que ChatGPT ait fini de charger, puis réessaie. Si cela continue, ChatGPT a changé quelque chose et l'extension doit être mise à jour."
+  },
+  "retry": {
+    "message": "Réessayer"
+  },
+  "oneSearch": {
+    "message": "1 recherche pour cette question"
+  },
+  "manySearches": {
+    "message": "$1 recherches pour cette question"
+  },
+  "question": {
+    "message": "Question"
+  },
+  "unnamed": {
+    "message": "Début de la conversation non chargé"
+  },
+  "tabSearches": {
+    "message": "Recherches"
+  },
+  "tabPages": {
+    "message": "Pages trouvées"
+  },
+  "copy": {
+    "message": "Copier cette recherche"
+  },
+  "copied": {
+    "message": "Copié"
+  },
+  "google": {
+    "message": "La chercher sur Google"
+  },
+  "inside": {
+    "message": "seulement sur $1"
+  },
+  "cited": {
+    "message": "dans la réponse"
+  },
+  "opened": {
+    "message": "ouverte"
+  },
+  "pageCounts": {
+    "message": "Ouvertes par ChatGPT : $1 · Dans la réponse : $2"
+  },
+  "site": {
+    "message": "Ton site y est-il ?"
+  },
+  "sitePlaceholder": {
+    "message": "exemple.fr"
+  },
+  "siteCited": {
+    "message": "Oui : la réponse renvoie vers $1."
+  },
+  "siteOpened": {
+    "message": "Ouvert, mais sans lien : ChatGPT a ouvert une page de $1, mais sa réponse n'y renvoie pas."
+  },
+  "siteSkipped": {
+    "message": "Trouvé, mais pas ouvert : $1 est sorti dans les recherches de ChatGPT, mais il a ouvert d'autres pages."
+  },
+  "siteFound": {
+    "message": "Trouvé, mais sans lien : ChatGPT est tombé sur $1, mais sa réponse n'y renvoie pas."
+  },
+  "siteAbsent": {
+    "message": "Non : ChatGPT n'est pas tombé sur $1."
+  },
+  "siteWrong": {
+    "message": "Tape l'adresse d'un site, comme exemple.fr."
+  },
+  "copyAll": {
+    "message": "Copier les recherches"
+  },
+  "partial": {
+    "message": "Longue conversation : seules ses dernières questions sont listées."
+  },
+  "noPages": {
+    "message": "ChatGPT n'a envoyé aucune page pour cette question."
+  },
+  "footer": {
+    "message": "Gratuit, par Finn Garden"
+  },
+  "independent": {
+    "message": "Sans lien avec OpenAI"
+  },
+  "wordless": {
+    "message": "Question sans texte"
+  },
+  "siteUnknown": {
+    "message": "Impossible à dire : ChatGPT n'a pas envoyé les pages trouvées."
+  },
+  "noneEndTitle": {
+    "message": "Aucune recherche dans la partie chargée"
+  },
+  "noneEndText": {
+    "message": "ChatGPT n'envoie que la fin d'une longue conversation, et cette partie ne contient aucune recherche. Repose ta question dans une nouvelle conversation, avec la recherche web."
+  },
+  "zeroSearches": {
+    "message": "Aucune recherche à montrer"
+  },
+  "copyPages": {
+    "message": "Copier les pages"
+  },
+  "unfinishedTitle": {
+    "message": "La réponse n'est pas finie"
+  },
+  "unfinishedText": {
+    "message": "La fin de la réponse de ChatGPT n'est pas arrivée. Attends qu'il ait fini, puis relis. S'il s'est arrêté, repose ta question."
+  },
+  "lastUnfinished": {
+    "message": "La fin de la dernière réponse n'est pas arrivée."
+  },
+  "lastHidden": {
+    "message": "Pour ta dernière question, ChatGPT n'a pas envoyé ses recherches."
+  },
+  "readyTitle": {
+    "message": "Pose ta question"
+  },
+  "readyText": {
+    "message": "Ses recherches s'affichent ici pendant que ChatGPT répond. La recherche web doit être activée : clique sur + dans la zone de texte de ChatGPT et choisis Recherche web."
+  },
+  "reloadOr": {
+    "message": "Ou pose ta prochaine question : ses recherches s'affichent ici pendant que ChatGPT répond, sans recharger."
+  },
+  "live": {
+    "message": "ChatGPT répond encore : d'autres recherches peuvent arriver."
+  },
+  "liveNone": {
+    "message": "ChatGPT répond. Ses recherches s'affichent ici au fur et à mesure."
+  },
+  "someUnread": {
+    "message": "Certaines réponses de cette page n'ont pas été lues."
+  },
+  "siteLive": {
+    "message": "Pas pour l'instant."
+  },
+  "siteFoundLive": {
+    "message": "ChatGPT a trouvé $1. La fin de la réponse dira si elle y renvoie."
+  },
+  "temporary": {
+    "message": "Conversation temporaire : si tu recharges la page, tu la perds."
+  },
+  "temporaryWhy": {
+    "message": "Seules les réponses écrites pendant que ce panneau est ouvert peuvent être lues."
+  }
+}
