@@ -6,8 +6,8 @@ ChatGPT doesn't search the web with your question. It writes its own searches, a
 
 ![The panel beside a conversation: the searches ChatGPT ran, one per line](docs/panel.png)
 
-- **Get it:** [Chrome Web Store](STORE_URL) (Chrome, Edge, Brave)
-- **Read about it:** [query-fan-out.finngarden.com](https://query-fan-out.finngarden.com) · [en français](https://query-fan-out.finngarden.com/fr)
+- **Get it:** it is waiting for the Chrome Web Store's review. Until then, [build it yourself](#build-it-yourself) (Chrome, Edge, Brave).
+- **More free tools:** [finngarden.com/tools](https://finngarden.com/tools)
 
 ## Use it
 
