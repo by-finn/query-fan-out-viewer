@@ -6,8 +6,8 @@ ChatGPT doesn't search the web with your question. It writes its own searches, a
 
 ![The panel beside a conversation: the searches ChatGPT ran, one per line](docs/panel.png)
 
-- **Get it:** it is waiting for the Chrome Web Store's review. Until then, [build it yourself](#build-it-yourself) (Chrome, Edge, Brave).
-- **More free tools:** [finngarden.com/tools](https://finngarden.com/tools)
+- **Get it:** [Chrome Web Store](https://chromewebstore.google.com/detail/query-fan-out-viewer-by-f/eebbmfhdeafbdoefkolnifaojapmbkgf) (Chrome, Edge, Brave)
+- **Read about it:** [query-fan-out.finngarden.com](https://query-fan-out.finngarden.com) · [en français](https://query-fan-out.finngarden.com/fr)
 
 ## Use it
 
@@ -15,7 +15,7 @@ ChatGPT doesn't search the web with your question. It writes its own searches, a
 2. Ask your question with web search on. The searches show up while ChatGPT answers, then the pages: those the answer links to first, then those ChatGPT opened, then the others.
 3. For an answer you already have, open the conversation, click the icon, then **Reload and read**.
 
-Type your site's address to see how far it went: found, opened by ChatGPT, or linked in the answer. You can copy the searches or the pages, and open any search in Google.
+Type your site's address to see whether ChatGPT found it, opened it or linked to it in its answer. You can copy the searches or the pages, and open any search in Google.
 
 The panel is in English or in French, after your browser's language.
 
